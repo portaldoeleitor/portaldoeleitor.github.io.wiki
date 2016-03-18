@@ -1,1 +1,1 @@
-Welcome to the portaldoeleitor.github.io wiki!
+Aqui serão inseridas informações sobre como trabalhar com o site.
